@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Budget Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>💰 Budget Dashboard</h1>
+
+  <!-- INCOME -->
+  <input type="number" id="incomeInput" placeholder="Enter Income">
+  <button onclick="setIncome()">Set Income</button>
+
+  <h2>Income: ₹<span id="income">0</span></h2>
+
+  <hr>
+
+  <h3>💸 Expenses</h3>
+
+  <input type="number" id="groceryInput" placeholder="Grocery">
+  <input type="number" id="rentInput" placeholder="Rent">
+  <input type="number" id="shoppingInput" placeholder="Shopping">
+  <input type="number" id="foodInput" placeholder="Food">
+  <input type="number" id="extraInput" placeholder="Extra">
+
+  <button onclick="calculate()">Calculate</button>
+
+  <hr>
+
+  <!-- BREAKDOWN -->
+  <h3>📊 Expense Breakdown</h3>
+
+  <div id="groceryBox">🛒 Grocery: ₹0</div>
+  <div id="rentBox">🏠 Rent: ₹0</div>
+  <div id="shoppingBox">🛍 Shopping: ₹0</div>
+    <div id="foodBox">🍔 Food: ₹0</div>
+  <div id="extraBox">📦 Extra: ₹0</div>
+
+  <hr>
+
+  <h2>Total Expense: ₹<span id="totalExpense">0</span></h2>
+  <h2>💵 Savings: ₹<span id="savings"></span></h2>
+
+  <h3 id="advice"></h3>
+
+
+<button class="refresh-btn" onclick="location.reload()">Refresh</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
